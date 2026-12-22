@@ -13,3 +13,4 @@ dpkg -i opencv-no-lsx_4.13.0-1_ls2k0300_loongarch64.deb
 
 4.13.0 2.5.2
 
+支持 cv2 和 imshow() 等。
