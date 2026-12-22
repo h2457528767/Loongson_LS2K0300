@@ -7,3 +7,8 @@
 ## Fortran Project
 
  - JC model
+
+## OpenCV Project
+
+ - Face Detection
+ 
