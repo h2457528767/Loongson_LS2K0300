@@ -4,7 +4,7 @@
 
 终端执行指令 
 
-```
+```bash
 python3 fd.py
 ```
 
