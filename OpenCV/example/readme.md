@@ -1,6 +1,7 @@
 
 ## OpenCV Example
 
+## 人脸检测
 
 终端执行指令 
 
@@ -26,3 +27,15 @@ python3 fd.py
 检出 6 人 | 总耗时 5677 ms | 0.18 FPS
 已保存结果到 result.jpg
 ```
+
+## 姿态识别
+
+终端执行指令 
+
+```bash
+python3 pos.py
+```
+
+加载本地图片；
+
+弹窗显示推理结果。
