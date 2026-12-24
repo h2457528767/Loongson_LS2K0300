@@ -38,6 +38,18 @@ HA 使用独立的 Python 3.14 venv 。
 
 ## 安装
 
+## 所需环境
+
+终端执行如下指令，安装所需软件包
+
+```bash
+sudo apt install -y --no-install-recommends bcrypt cffi cryptography frozenlist greenlet idna ifaddr libjpeg-turbo libsodium libwebp markupsafe multidict numpy openjpeg orjson pillow pycares pycparser pynacl pyyaml regex six uv yaml zeroconf
+```
+
+环境所需软件包安装完成，确认存储空间预留 2GB . 
+
+
+
 ### 离线安装
 
 将 `*.deb` 复制到目标板，以 root 执行
@@ -54,7 +66,7 @@ sudo dpkg -i homeassistant_2026.12.3_loongarch64.deb
 4. 安装过程不访问网络。
 
 
-
+等待 30 分钟安装完成。
 
 ### 启动与访问
 
